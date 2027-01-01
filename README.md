@@ -113,12 +113,12 @@ mindmap
 
 ## Screenshots
 
-<img width="1272" height="237" alt="E1 1" src="https://github.com/user-attachments/assets/3d395d03-cbb4-4c01-a622-d9da6f544d5a" />
-
+<img width="900" height="237" alt="E1 1" src="https://github.com/user-attachments/assets/3d395d03-cbb4-4c01-a622-d9da6f544d5a" />
+<br><br>
 <img width="555" height="207" alt="E1 2" src="https://github.com/user-attachments/assets/d9b1bc7b-bfaf-4a8d-9f3a-1f9875c35b9d" />
-
-<img width="1442" height="421" alt="E1 3" src="https://github.com/user-attachments/assets/65352410-b9ad-4302-8763-2785a9747dd8" />
-
+<br><br>
+<img width="900" height="421" alt="E1 3" src="https://github.com/user-attachments/assets/65352410-b9ad-4302-8763-2785a9747dd8" />
+<br><br>
 
 ## Project Workflow
 
